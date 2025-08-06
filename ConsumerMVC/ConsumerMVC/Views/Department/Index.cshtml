@@ -1,0 +1,18 @@
+﻿
+    <input type="text" id="depId"/>
+    <button onclick="GetDepartment()">Get Department</button>
+    <div id="MyDiv"></div>
+    <script src=""></script> <!--jquery-->'
+    <script>
+        function GetDepartment() {
+            var deptid = document.getElementById("depId").value;
+            var myDiv = document.getElementById("MyDiv"); 
+            $.ajax({
+                url: "/api/Department/GetById/" + deptid,
+                success: function (result) {
+                    myDiv.innerHTML = result.name;
+                    myDiv.innerHTML = result.description;
+                }
+            })
+        }
+    </script>

@@ -1,0 +1,207 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "A:\\ziad\\c#\\ConsumerMVC\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{ADA563E1-7EB3-4EF5-B49F-B7C79AC1DAE6}|ConsumerMVC\\ConsumerMVC.csproj|a:\\ziad\\c#\\consumermvc\\consumermvc\\controllers\\employeecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ADA563E1-7EB3-4EF5-B49F-B7C79AC1DAE6}|ConsumerMVC\\ConsumerMVC.csproj|solutionrelative:consumermvc\\controllers\\employeecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ADA563E1-7EB3-4EF5-B49F-B7C79AC1DAE6}|ConsumerMVC\\ConsumerMVC.csproj|a:\\ziad\\c#\\consumermvc\\consumermvc\\models\\genres.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ADA563E1-7EB3-4EF5-B49F-B7C79AC1DAE6}|ConsumerMVC\\ConsumerMVC.csproj|solutionrelative:consumermvc\\models\\genres.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ADA563E1-7EB3-4EF5-B49F-B7C79AC1DAE6}|ConsumerMVC\\ConsumerMVC.csproj|a:\\ziad\\c#\\consumermvc\\consumermvc\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ADA563E1-7EB3-4EF5-B49F-B7C79AC1DAE6}|ConsumerMVC\\ConsumerMVC.csproj|solutionrelative:consumermvc\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ADA563E1-7EB3-4EF5-B49F-B7C79AC1DAE6}|ConsumerMVC\\ConsumerMVC.csproj|a:\\ziad\\c#\\consumermvc\\consumermvc\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ADA563E1-7EB3-4EF5-B49F-B7C79AC1DAE6}|ConsumerMVC\\ConsumerMVC.csproj|solutionrelative:consumermvc\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ADA563E1-7EB3-4EF5-B49F-B7C79AC1DAE6}|ConsumerMVC\\ConsumerMVC.csproj|a:\\ziad\\c#\\consumermvc\\consumermvc\\views\\employee\\add.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{ADA563E1-7EB3-4EF5-B49F-B7C79AC1DAE6}|ConsumerMVC\\ConsumerMVC.csproj|solutionrelative:consumermvc\\views\\employee\\add.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ADA563E1-7EB3-4EF5-B49F-B7C79AC1DAE6}|ConsumerMVC\\ConsumerMVC.csproj|a:\\ziad\\c#\\consumermvc\\consumermvc\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{ADA563E1-7EB3-4EF5-B49F-B7C79AC1DAE6}|ConsumerMVC\\ConsumerMVC.csproj|solutionrelative:consumermvc\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ADA563E1-7EB3-4EF5-B49F-B7C79AC1DAE6}|ConsumerMVC\\ConsumerMVC.csproj|a:\\ziad\\c#\\consumermvc\\consumermvc\\views\\employee\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{ADA563E1-7EB3-4EF5-B49F-B7C79AC1DAE6}|ConsumerMVC\\ConsumerMVC.csproj|solutionrelative:consumermvc\\views\\employee\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ADA563E1-7EB3-4EF5-B49F-B7C79AC1DAE6}|ConsumerMVC\\ConsumerMVC.csproj|a:\\ziad\\c#\\consumermvc\\consumermvc\\views\\employee\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{ADA563E1-7EB3-4EF5-B49F-B7C79AC1DAE6}|ConsumerMVC\\ConsumerMVC.csproj|solutionrelative:consumermvc\\views\\employee\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ADA563E1-7EB3-4EF5-B49F-B7C79AC1DAE6}|ConsumerMVC\\ConsumerMVC.csproj|a:\\ziad\\c#\\consumermvc\\consumermvc\\views\\department\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{ADA563E1-7EB3-4EF5-B49F-B7C79AC1DAE6}|ConsumerMVC\\ConsumerMVC.csproj|solutionrelative:consumermvc\\views\\department\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ADA563E1-7EB3-4EF5-B49F-B7C79AC1DAE6}|ConsumerMVC\\ConsumerMVC.csproj|a:\\ziad\\c#\\consumermvc\\consumermvc\\models\\emp.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ADA563E1-7EB3-4EF5-B49F-B7C79AC1DAE6}|ConsumerMVC\\ConsumerMVC.csproj|solutionrelative:consumermvc\\models\\emp.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 1197,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Add.cshtml",
+              "DocumentMoniker": "A:\\ziad\\c#\\ConsumerMVC\\ConsumerMVC\\Views\\Employee\\Add.cshtml",
+              "RelativeDocumentMoniker": "ConsumerMVC\\Views\\Employee\\Add.cshtml",
+              "ToolTip": "A:\\ziad\\c#\\ConsumerMVC\\ConsumerMVC\\Views\\Employee\\Add.cshtml",
+              "RelativeToolTip": "ConsumerMVC\\Views\\Employee\\Add.cshtml",
+              "ViewState": "AgIAACwAAAAAAAAAAAAiwEIAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-06-23T04:43:57.592Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "A:\\ziad\\c#\\ConsumerMVC\\ConsumerMVC\\Views\\Employee\\Details.cshtml",
+              "RelativeDocumentMoniker": "ConsumerMVC\\Views\\Employee\\Details.cshtml",
+              "ToolTip": "A:\\ziad\\c#\\ConsumerMVC\\ConsumerMVC\\Views\\Employee\\Details.cshtml",
+              "RelativeToolTip": "ConsumerMVC\\Views\\Employee\\Details.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-06-23T03:40:24.813Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "GenRes.cs",
+              "DocumentMoniker": "A:\\ziad\\c#\\ConsumerMVC\\ConsumerMVC\\Models\\GenRes.cs",
+              "RelativeDocumentMoniker": "ConsumerMVC\\Models\\GenRes.cs",
+              "ToolTip": "A:\\ziad\\c#\\ConsumerMVC\\ConsumerMVC\\Models\\GenRes.cs",
+              "RelativeToolTip": "ConsumerMVC\\Models\\GenRes.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-23T03:39:17.035Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Emp.cs",
+              "DocumentMoniker": "A:\\ziad\\c#\\ConsumerMVC\\ConsumerMVC\\Models\\Emp.cs",
+              "RelativeDocumentMoniker": "ConsumerMVC\\Models\\Emp.cs",
+              "ToolTip": "A:\\ziad\\c#\\ConsumerMVC\\ConsumerMVC\\Models\\Emp.cs",
+              "RelativeToolTip": "ConsumerMVC\\Models\\Emp.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-23T03:07:09.29Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "A:\\ziad\\c#\\ConsumerMVC\\ConsumerMVC\\Program.cs",
+              "RelativeDocumentMoniker": "ConsumerMVC\\Program.cs",
+              "ToolTip": "A:\\ziad\\c#\\ConsumerMVC\\ConsumerMVC\\Program.cs",
+              "RelativeToolTip": "ConsumerMVC\\Program.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAxwAsAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-23T02:36:34.879Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "A:\\ziad\\c#\\ConsumerMVC\\ConsumerMVC\\Views\\Department\\Index.cshtml",
+              "RelativeDocumentMoniker": "ConsumerMVC\\Views\\Department\\Index.cshtml",
+              "ToolTip": "A:\\ziad\\c#\\ConsumerMVC\\ConsumerMVC\\Views\\Department\\Index.cshtml",
+              "RelativeToolTip": "ConsumerMVC\\Views\\Department\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-06-23T00:45:56.238Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "EmployeeController.cs",
+              "DocumentMoniker": "A:\\ziad\\c#\\ConsumerMVC\\ConsumerMVC\\Controllers\\EmployeeController.cs",
+              "RelativeDocumentMoniker": "ConsumerMVC\\Controllers\\EmployeeController.cs",
+              "ToolTip": "A:\\ziad\\c#\\ConsumerMVC\\ConsumerMVC\\Controllers\\EmployeeController.cs*",
+              "RelativeToolTip": "ConsumerMVC\\Controllers\\EmployeeController.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-23T00:45:25.271Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "A:\\ziad\\c#\\ConsumerMVC\\ConsumerMVC\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "ConsumerMVC\\Controllers\\HomeController.cs",
+              "ToolTip": "A:\\ziad\\c#\\ConsumerMVC\\ConsumerMVC\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "ConsumerMVC\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-23T00:44:17.732Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "A:\\ziad\\c#\\ConsumerMVC\\ConsumerMVC\\Views\\Employee\\Index.cshtml",
+              "RelativeDocumentMoniker": "ConsumerMVC\\Views\\Employee\\Index.cshtml",
+              "ToolTip": "A:\\ziad\\c#\\ConsumerMVC\\ConsumerMVC\\Views\\Employee\\Index.cshtml",
+              "RelativeToolTip": "ConsumerMVC\\Views\\Employee\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-06-23T04:10:41.829Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "A:\\ziad\\c#\\ConsumerMVC\\ConsumerMVC\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "ConsumerMVC\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "A:\\ziad\\c#\\ConsumerMVC\\ConsumerMVC\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "ConsumerMVC\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAABkAAAB8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-06-23T00:44:26.11Z"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 36,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{0ad07096-bba9-4900-a651-0598d26f6d24}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,213 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Admin\\source\\repos\\CourseInstructorAPI\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F1620EFC-468C-47DE-91AE-89477E8FDF11}|CourseInstructorAPI\\CourseInstructorAPI.csproj|c:\\users\\admin\\source\\repos\\courseinstructorapi\\courseinstructorapi\\dtos\\registerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F1620EFC-468C-47DE-91AE-89477E8FDF11}|CourseInstructorAPI\\CourseInstructorAPI.csproj|solutionrelative:courseinstructorapi\\dtos\\registerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F1620EFC-468C-47DE-91AE-89477E8FDF11}|CourseInstructorAPI\\CourseInstructorAPI.csproj|c:\\users\\admin\\source\\repos\\courseinstructorapi\\courseinstructorapi\\dtos\\logindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F1620EFC-468C-47DE-91AE-89477E8FDF11}|CourseInstructorAPI\\CourseInstructorAPI.csproj|solutionrelative:courseinstructorapi\\dtos\\logindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F1620EFC-468C-47DE-91AE-89477E8FDF11}|CourseInstructorAPI\\CourseInstructorAPI.csproj|c:\\users\\admin\\source\\repos\\courseinstructorapi\\courseinstructorapi\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F1620EFC-468C-47DE-91AE-89477E8FDF11}|CourseInstructorAPI\\CourseInstructorAPI.csproj|solutionrelative:courseinstructorapi\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F1620EFC-468C-47DE-91AE-89477E8FDF11}|CourseInstructorAPI\\CourseInstructorAPI.csproj|c:\\users\\admin\\source\\repos\\courseinstructorapi\\courseinstructorapi\\controllers\\instructorscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F1620EFC-468C-47DE-91AE-89477E8FDF11}|CourseInstructorAPI\\CourseInstructorAPI.csproj|solutionrelative:courseinstructorapi\\controllers\\instructorscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F1620EFC-468C-47DE-91AE-89477E8FDF11}|CourseInstructorAPI\\CourseInstructorAPI.csproj|c:\\users\\admin\\source\\repos\\courseinstructorapi\\courseinstructorapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{F1620EFC-468C-47DE-91AE-89477E8FDF11}|CourseInstructorAPI\\CourseInstructorAPI.csproj|solutionrelative:courseinstructorapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F1620EFC-468C-47DE-91AE-89477E8FDF11}|CourseInstructorAPI\\CourseInstructorAPI.csproj|c:\\users\\admin\\source\\repos\\courseinstructorapi\\courseinstructorapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F1620EFC-468C-47DE-91AE-89477E8FDF11}|CourseInstructorAPI\\CourseInstructorAPI.csproj|solutionrelative:courseinstructorapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F1620EFC-468C-47DE-91AE-89477E8FDF11}|CourseInstructorAPI\\CourseInstructorAPI.csproj|c:\\users\\admin\\source\\repos\\courseinstructorapi\\courseinstructorapi\\dtos\\instructorwithcoursesdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F1620EFC-468C-47DE-91AE-89477E8FDF11}|CourseInstructorAPI\\CourseInstructorAPI.csproj|solutionrelative:courseinstructorapi\\dtos\\instructorwithcoursesdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F1620EFC-468C-47DE-91AE-89477E8FDF11}|CourseInstructorAPI\\CourseInstructorAPI.csproj|c:\\users\\admin\\source\\repos\\courseinstructorapi\\courseinstructorapi\\models\\applicationuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F1620EFC-468C-47DE-91AE-89477E8FDF11}|CourseInstructorAPI\\CourseInstructorAPI.csproj|solutionrelative:courseinstructorapi\\models\\applicationuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F1620EFC-468C-47DE-91AE-89477E8FDF11}|CourseInstructorAPI\\CourseInstructorAPI.csproj|c:\\users\\admin\\source\\repos\\courseinstructorapi\\courseinstructorapi\\dtos\\coursewithinstructordto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F1620EFC-468C-47DE-91AE-89477E8FDF11}|CourseInstructorAPI\\CourseInstructorAPI.csproj|solutionrelative:courseinstructorapi\\dtos\\coursewithinstructordto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F1620EFC-468C-47DE-91AE-89477E8FDF11}|CourseInstructorAPI\\CourseInstructorAPI.csproj|c:\\users\\admin\\source\\repos\\courseinstructorapi\\courseinstructorapi\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F1620EFC-468C-47DE-91AE-89477E8FDF11}|CourseInstructorAPI\\CourseInstructorAPI.csproj|solutionrelative:courseinstructorapi\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F1620EFC-468C-47DE-91AE-89477E8FDF11}|CourseInstructorAPI\\CourseInstructorAPI.csproj|c:\\users\\admin\\source\\repos\\courseinstructorapi\\courseinstructorapi\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{F1620EFC-468C-47DE-91AE-89477E8FDF11}|CourseInstructorAPI\\CourseInstructorAPI.csproj|solutionrelative:courseinstructorapi\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F1620EFC-468C-47DE-91AE-89477E8FDF11}|CourseInstructorAPI\\CourseInstructorAPI.csproj|c:\\users\\admin\\source\\repos\\courseinstructorapi\\courseinstructorapi\\migrations\\20250627223627_addidentitytables.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F1620EFC-468C-47DE-91AE-89477E8FDF11}|CourseInstructorAPI\\CourseInstructorAPI.csproj|solutionrelative:courseinstructorapi\\migrations\\20250627223627_addidentitytables.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "InstructorsController.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\CourseInstructorAPI\\CourseInstructorAPI\\Controllers\\InstructorsController.cs",
+              "RelativeDocumentMoniker": "CourseInstructorAPI\\Controllers\\InstructorsController.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\CourseInstructorAPI\\CourseInstructorAPI\\Controllers\\InstructorsController.cs",
+              "RelativeToolTip": "CourseInstructorAPI\\Controllers\\InstructorsController.cs",
+              "ViewState": "AgIAAJ8AAAAAAAAAAAAowBkAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-23T10:51:40.984Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "InstructorWithCoursesDto.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\CourseInstructorAPI\\CourseInstructorAPI\\DTOs\\InstructorWithCoursesDto.cs",
+              "RelativeDocumentMoniker": "CourseInstructorAPI\\DTOs\\InstructorWithCoursesDto.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\CourseInstructorAPI\\CourseInstructorAPI\\DTOs\\InstructorWithCoursesDto.cs",
+              "RelativeToolTip": "CourseInstructorAPI\\DTOs\\InstructorWithCoursesDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-23T10:24:06.981Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\CourseInstructorAPI\\CourseInstructorAPI\\appsettings.json",
+              "RelativeDocumentMoniker": "CourseInstructorAPI\\appsettings.json",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\CourseInstructorAPI\\CourseInstructorAPI\\appsettings.json",
+              "RelativeToolTip": "CourseInstructorAPI\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-06-27T21:34:14.464Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AccountController.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\CourseInstructorAPI\\CourseInstructorAPI\\Controllers\\AccountController.cs",
+              "RelativeDocumentMoniker": "CourseInstructorAPI\\Controllers\\AccountController.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\CourseInstructorAPI\\CourseInstructorAPI\\Controllers\\AccountController.cs",
+              "RelativeToolTip": "CourseInstructorAPI\\Controllers\\AccountController.cs",
+              "ViewState": "AgIAAD4AAAAAAAAAAAAgwEkAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-27T21:38:11.988Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "LoginDto.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\CourseInstructorAPI\\CourseInstructorAPI\\DTOs\\LoginDto.cs",
+              "RelativeDocumentMoniker": "CourseInstructorAPI\\DTOs\\LoginDto.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\CourseInstructorAPI\\CourseInstructorAPI\\DTOs\\LoginDto.cs",
+              "RelativeToolTip": "CourseInstructorAPI\\DTOs\\LoginDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-27T21:36:38.209Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "RegisterDto.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\CourseInstructorAPI\\CourseInstructorAPI\\DTOs\\RegisterDto.cs",
+              "RelativeDocumentMoniker": "CourseInstructorAPI\\DTOs\\RegisterDto.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\CourseInstructorAPI\\CourseInstructorAPI\\DTOs\\RegisterDto.cs",
+              "RelativeToolTip": "CourseInstructorAPI\\DTOs\\RegisterDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-27T21:35:55.821Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\CourseInstructorAPI\\CourseInstructorAPI\\Program.cs",
+              "RelativeDocumentMoniker": "CourseInstructorAPI\\Program.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\CourseInstructorAPI\\CourseInstructorAPI\\Program.cs",
+              "RelativeToolTip": "CourseInstructorAPI\\Program.cs",
+              "ViewState": "AgIAADcAAAAAAAAAAAAQwDAAAABIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-26T06:50:17.144Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ApplicationUser.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\CourseInstructorAPI\\CourseInstructorAPI\\models\\ApplicationUser.cs",
+              "RelativeDocumentMoniker": "CourseInstructorAPI\\models\\ApplicationUser.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\CourseInstructorAPI\\CourseInstructorAPI\\models\\ApplicationUser.cs",
+              "RelativeToolTip": "CourseInstructorAPI\\models\\ApplicationUser.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-27T21:28:07.893Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "CourseWithInstructorDto.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\CourseInstructorAPI\\CourseInstructorAPI\\DTOs\\CourseWithInstructorDto.cs",
+              "RelativeDocumentMoniker": "CourseInstructorAPI\\DTOs\\CourseWithInstructorDto.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\CourseInstructorAPI\\CourseInstructorAPI\\DTOs\\CourseWithInstructorDto.cs",
+              "RelativeToolTip": "CourseInstructorAPI\\DTOs\\CourseWithInstructorDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-23T10:22:33.792Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\CourseInstructorAPI\\CourseInstructorAPI\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "CourseInstructorAPI\\Data\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\CourseInstructorAPI\\CourseInstructorAPI\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "CourseInstructorAPI\\Data\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-27T21:29:53.107Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "20250627223627_AddIdentityTables.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\CourseInstructorAPI\\CourseInstructorAPI\\Migrations\\20250627223627_AddIdentityTables.cs",
+              "RelativeDocumentMoniker": "CourseInstructorAPI\\Migrations\\20250627223627_AddIdentityTables.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\CourseInstructorAPI\\CourseInstructorAPI\\Migrations\\20250627223627_AddIdentityTables.cs",
+              "RelativeToolTip": "CourseInstructorAPI\\Migrations\\20250627223627_AddIdentityTables.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-27T22:36:28.328Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\CourseInstructorAPI\\CourseInstructorAPI\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "CourseInstructorAPI\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\CourseInstructorAPI\\CourseInstructorAPI\\Properties\\launchSettings.json",
+              "RelativeToolTip": "CourseInstructorAPI\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAIBJwBQAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-06-27T15:21:51.197Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
